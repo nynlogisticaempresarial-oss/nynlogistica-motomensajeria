@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NYN Logística | Motomensajería en Villa Ballester</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+    body {
+      background-color: #fff;
+      color: #222;
+    }
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 {
+      color: #ffcc00;
+      font-size: 1.8em;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('https://images.unsplash.com/photo-1604697962303-5a9a7be5bdfa?auto=format&fit=crop&w=1400&q=80') center/cover;
+      color: white;
+      text-align: center;
+      padding: 150px 20px;
+    }
+    .hero h2 {
+      font-size: 3em;
+      color: #ffcc00;
+    }
+    .hero p {
+      font-size: 1.3em;
+      margin-top: 15px;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    h2.section-title {
+      color: #d80000;
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+    .services, .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #f9f9f9;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    .cta {
+      background-color: #ffcc00;
+      color: #000;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 20px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .cta:hover {
+      background-color: #d80000;
+      color: white;
+    }
+    footer {
+      background-color: #000;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 0.9em;
+    }
+    /* Botón flotante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+      z-index: 1000;
+      transition: 0.3s;
+    }
+    .whatsapp-float:hover {
+      background-color: #1ebe5b;
+    }
+    .whatsapp-float i {
+      margin-top: 16px;
+    }
+    @media(max-width: 600px){
+      .hero h2 { font-size: 2em; }
+      header { flex-direction: column; }
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/a2e0e6a88f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <header>
+    <h1>NYN LOGÍSTICA</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#funciona">Cómo Funciona</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h2>Entregas rápidas y seguras en Villa Ballester</h2>
+    <p>Motomensajería profesional, confiable y con seguimiento por WhatsApp.</p>
+    <a class="cta" href="https://wa.me/541141591929" target="_blank">💬 Pedí tu envío ahora</a>
+  </section>
+
+  <section id="servicios">
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <h3>🚀 Envíos Exprés</h3>
+        <p>Retiro y entrega en pocas horas dentro de la zona norte y alrededores.</p>
+      </div>
+      <div class="card">
+        <h3>📦 Paquetería Segura</h3>
+        <p>Traslado de paquetes y documentos con confirmación de entrega.</p>
+      </div>
+      <div class="card">
+        <h3>📍 Seguimiento en Tiempo Real</h3>
+        <p>Recibí notificaciones por WhatsApp en cada etapa del envío.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="funciona">
+    <h2 class="section-title">Cómo Funciona</h2>
+    <div class="services">
+      <div class="card"><h3>1️⃣ Pedí tu envío</h3><p>Contactanos por WhatsApp con los datos de retiro y entrega.</p></div>
+      <div class="card"><h3>2️⃣ Retiro rápido</h3><p>Un mensajero pasa a buscar tu paquete en minutos.</p></div>
+      <div class="card"><h3>3️⃣ Entrega segura</h3><p>Te avisamos en cuanto tu envío llega al destino.</p></div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2 class="section-title">Contactanos</h2>
+    <p>¿Tenés un envío urgente? Escribinos por WhatsApp y te respondemos al instante.</p>
+    <a class="cta" href="https://wa.me/541141591929" target="_blank">📱 Enviar mensaje</a>
+  </section>
+
+  <footer>
+    <p>© 2025 NYN Logística — Motomensajería y Paquetería en Villa Ballester</p>
+    <p>📞 WhatsApp: +54 11 4159-1929</p>
+  </footer>
+
+  <a href="https://wa.me/541141591929" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+</body>
+</html>
